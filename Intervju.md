@@ -5,7 +5,7 @@ Korisnik aplikacije putem SignUp forme kreira svoj nalog na platformi. Potrebne 
 
 1. Da li je potrebno da korisnik restartuje lozinku?
 Lično smatram da treba ostaviti opciju da se manuelno restartuje lozinka korisnika. 
-Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa podacima `Username` i `ID električnog brojila`.
+Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa podacima `Username` i `ID električnog brojila`, te putem `AdminPanel` se korisniku može restartovati lozinka za pristup aplikaciji.
 
 ## User Panel👤
 
