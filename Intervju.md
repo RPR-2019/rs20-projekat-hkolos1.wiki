@@ -1,11 +1,11 @@
 # Aplikacija za naplatu električne energije
 
-Korisnički interfejs će biti namijenjen za `User Panel` i `Admin Panel`.
+Korisnički interfejs će biti namijenjen za korisnike putem `UserPanel` i za uposlenike putem `AdminPanel`
 Korisnik aplikacije putem SignUp forme kreira svoj nalog na platformi. Potrebne informacije za bazu podataka unutar registracije na aplikaciji su lični podaci `Ime, Prezime, Username, Password, Spol, Email adresa, Fotografija, Mjerno mjesto(ID brojila)`
 
 1. Da li je potrebno da korisnik restartuje lozinku?
 Lično smatram da treba ostaviti opciju da se manuelno restartuje lozinka korisnika. 
-Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa podacima Username i ID električnog brojila.
+Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa podacima `Username` i `ID električnog brojila`.
 
 ## User Panel
 
@@ -15,14 +15,14 @@ Još jedna opcija na `User Panelu` je da se ostavi mogućnost slanja Support Tic
 ## Admin Panel
 
 Na Admin Panelu su planirana četiri interaktivna buttona na dashboardu. 
-**Prvi button** vodi do ekrana gdje se uplata računa za električnu energiju odobrava i skladišti u bazu podataka. 
-**Drugi button** je namijenjen za dodavanje i slanje novih računa korisnicima upisivanjem ID Brojila korisnika, potom automatski putem formule za računanje potrošnje električne energije, potom unose se podaci sa mjernog mjesta i tarifa. Gdje dobijamo mjesečni račun u valuti BAM.
-**Treći buton** nas vodi do ekrana gdje se skladište neplaćeni računi od strane korisnika, ukoliko nisu izvršili svoje obaveze prema kompaniji koja isporučuje električnu energiju, te ih na taj način možemo obavijestiti o neizmirenim dugovanjima.
-**Četvrti button** nas vodi do ekrana koji je namijenjen za monitorning feedbacka korisnika, sugestija, žalbi, kao i izvršavanje Support Ticketa.
+`Prvi button` vodi do ekrana gdje se uplata računa za električnu energiju odobrava i skladišti u bazu podataka. 
+`Drugi button` je namijenjen za dodavanje i slanje novih računa korisnicima upisivanjem `ID Brojila korisnika`, potom automatski putem `formule za računanje potrošnje električne energije`, potom unose se podaci sa mjernog mjesta i tarifa. Gdje dobijamo mjesečni račun u valuti BAM.
+`Treći buton` nas vodi do ekrana gdje se skladište neplaćeni računi od strane korisnika, ukoliko nisu izvršili svoje obaveze prema kompaniji koja isporučuje električnu energiju, te ih na taj način možemo obavijestiti o neizmirenim dugovanjima.
+`Četvrti button` nas vodi do ekrana koji je namijenjen za monitorning feedbacka korisnika, sugestija, žalbi, kao i izvršavanje Support Ticketa.
 
-1. Plaćanje računa sa bilo koje udaljenosti (pogodno u vremenima pandemije izazvane virusom COVID-19).
+1. Plaćanje računa sa bilo koje udaljenosti (pogodno u vremenima pandemije izazvane virusom _COVID-19_).
 2. Prijateljski nastrojen korisnički interfejs, znatno olakšan koji mogu koristiti i korisnici treće životne dobi.
-3. Tehnologije koje sam planirao koristiti: JavaFX, SQLite i CSS.
+3. Tehnologije koje sam planirao koristiti: **JavaFX, SQLite i CSS.**
 
-P.S. Obzirom da će ovo biti akademski projekat, nisam planirao raditi na zaštiti podataka.
+**P.S. Obzirom da će ovo biti akademski projekat, nisam planirao raditi na zaštiti podataka.**
 
