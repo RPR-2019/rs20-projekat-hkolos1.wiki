@@ -1,7 +1,7 @@
 # Aplikacija za naplatu električne energije
 
 Korisnički interfejs namijenjen za `User` i `Admin` panele.
-Korisnik aplikacije putem SignUp forme kreira svoj nalog na platformi. Potrebne informacije za bazu podataka unutar registracije na aplikaciji su lični podaci (Ime, Prezime, Username, Password, Spol, Email adresa, Fotografija, Mjerno mjesto(ID brojila)).
+Korisnik aplikacije putem SignUp forme kreira svoj nalog na platformi. Potrebne informacije za bazu podataka unutar registracije na aplikaciji su lični podaci (`Ime, Prezime, Username, Password, Spol, Email adresa, Fotografija, Mjerno mjesto(ID brojila)`).
 
 1. Da li je potrebno da korisnik restartuje lozinku?
 Lično smatram da treba ostaviti opciju da se manuelno restartuje lozinka korisnika. Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa podacima Username i ID električnog brojila.
