@@ -1,4 +1,4 @@
-# Aplikacija za naplatu električne energije
+# 🔌Aplikacija za naplatu električne energije⚡
 
 Korisnički interfejs će biti namijenjen za korisnike putem `UserPanel` i za uposlenike putem `AdminPanel`
 Korisnik aplikacije putem SignUp forme kreira svoj nalog na platformi. Potrebne informacije za bazu podataka unutar registracije na aplikaciji su lični podaci `Ime, Prezime, Username, Password, Spol, Email adresa, Fotografija, Mjerno mjesto(ID brojila)`
@@ -7,12 +7,12 @@ Korisnik aplikacije putem SignUp forme kreira svoj nalog na platformi. Potrebne 
 Lično smatram da treba ostaviti opciju da se manuelno restartuje lozinka korisnika. 
 Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa podacima `Username` i `ID električnog brojila`.
 
-## User Panel
+## User Panel👤
 
 Na User Panelu će biti jasno naglašen ID Brojila, kao i dva interaktivna buttona. Prvi button odvodi nas na panel plaćanja računa. Gdje se ostavlja korisniku da popuni validne podatke `IZNOS UPLATE, PODACI O KARTIČNOM PLAĆANJU`, i ukoliko su podaci validni oni će biti proslijeđeni na `Admin Panel`.
 Još jedna opcija na `User Panelu` je da se ostavi mogućnost slanja Support Ticketa ili jednostavno ostaviti sugestiju, uložiti žalbu na račun i slično.
 
-## Admin Panel
+## Admin Panel👨‍✈️
 
 Na Admin Panelu su planirana četiri interaktivna buttona na dashboardu. 
 `Prvi button` vodi do ekrana gdje se uplata računa za električnu energiju odobrava i skladišti u bazu podataka. 
