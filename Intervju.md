@@ -9,14 +9,14 @@ Odnosno, da prethodno korisnik pošalje zahtjev za restartovanje lozinke sa poda
 
 ## User Panel👤
 
-Na User Panelu će biti jasno naglašen ID Brojila, kao i dva interaktivna buttona. Prvi button odvodi nas na panel plaćanja računa. Gdje se ostavlja korisniku da popuni validne podatke `IZNOS UPLATE, PODACI O KARTIČNOM PLAĆANJU`, i ukoliko su podaci validni oni će biti proslijeđeni na `Admin Panel`.
-Još jedna opcija na `User Panelu` je da se ostavi mogućnost slanja Support Ticketa ili jednostavno ostaviti sugestiju, uložiti žalbu na račun i slično.
+Na User Panelu će biti jasno naglašen ID Brojila, kao i dva interaktivna buttona. Prvi button odvodi nas na panel plaćanja računa, gdje se ostavlja korisniku da popuni validne podatke `IZNOS UPLATE, PODACI O KARTIČNOM PLAĆANJU`, i ukoliko su podaci validni oni će biti proslijeđeni na `Admin Panel`.
+Još jedna opcija na `User Panelu` je da se ostavi mogućnost slanja Support Ticketa ili jednostavno ostavi sugestija, uloži žalba na račun i slično.
 
 ## Admin Panel👨‍✈️
 
 Na Admin Panelu su planirana četiri interaktivna buttona na dashboardu. 
 `Prvi button` vodi do ekrana gdje se uplata računa za električnu energiju odobrava i skladišti u bazu podataka. 
-`Drugi button` je namijenjen za dodavanje i slanje novih računa korisnicima upisivanjem `ID Brojila korisnika`, potom automatski putem `formule za računanje potrošnje električne energije`, potom unose se podaci sa mjernog mjesta i tarifa. Gdje dobijamo mjesečni račun u valuti BAM.
+`Drugi button` je namijenjen za dodavanje i slanje novih računa korisnicima upisivanjem `ID Brojila korisnika`, potom automatskim putem `formule za računanje potrošnje električne energije`(Formula za računanje tarife i potrošnje izražene u mjernjoj jednici kWh/BAM), potom unose se podaci sa mjernog mjesta i sama tarifa, gdje dobijamo mjesečni račun u valuti BAM.
 `Treći buton` nas vodi do ekrana gdje se skladište neplaćeni računi od strane korisnika, ukoliko nisu izvršili svoje obaveze prema kompaniji koja isporučuje električnu energiju, te ih na taj način možemo obavijestiti o neizmirenim dugovanjima.
 `Četvrti button` nas vodi do ekrana koji je namijenjen za monitorning feedbacka korisnika, sugestija, žalbi, kao i izvršavanje Support Ticketa.
 
