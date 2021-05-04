@@ -17,6 +17,12 @@ Još jedna opcija na `User Panelu` je da se ostavi mogućnost slanja Support Tic
 Na Admin Panelu su planirana četiri interaktivna buttona na dashboardu. 
 **Prvi button** vodi do ekrana gdje se uplata računa za električnu energiju odobrava i skladišti u bazu podataka. 
 **Drugi button** je namijenjen za dodavanje i slanje novih računa korisnicima upisivanjem ID Brojila korisnika, potom automatski putem formule za računanje potrošnje električne energije, potom unose se podaci sa mjernog mjesta i tarifa. Gdje dobijamo mjesečni račun u valuti BAM.
-**Treći buton** nas vodi do ekrana gdje stoje neplaćeni računi od strane korisnika, ukoliko nisu izvršili svoje obaveze prema kompaniji koja isporučuje električnu energiju, te ih na taj način možemo obavijestiti o neizmirenim dugovanjima.
+**Treći buton** nas vodi do ekrana gdje se skladište neplaćeni računi od strane korisnika, ukoliko nisu izvršili svoje obaveze prema kompaniji koja isporučuje električnu energiju, te ih na taj način možemo obavijestiti o neizmirenim dugovanjima.
 **Četvrti button** nas vodi do ekrana koji je namijenjen za monitorning feedbacka korisnika, sugestija, žalbi, kao i izvršavanje Support Ticketa.
+
+1. Plaćanje računa sa bilo koje udaljenosti (pogodno u vremenima pandemije izazvane virusom COVID-19).
+2. Prijateljski nastrojen korisnički interfejs, znatno olakšan koji mogu koristiti i korisnici treće životne dobi.
+3. Tehnologije koje sam planirao koristiti: JavaFX, SQLite i CSS.
+
+P.S. Obzirom da će ovo biti akademski projekat, nisam planirao raditi na zaštiti podataka.
 
