@@ -26,3 +26,11 @@ Na Admin Panelu su planirana četiri interaktivna buttona na dashboardu.
 
 **P.S. Obzirom da će ovo biti akademski projekat, nisam planirao raditi na zaštiti podataka.**
 
+### Odgovori na pitanja:
+
+1. Za prvo pitanje je vrlo dobra zamisao ona koju ste i sami predložili, pa u skladu s tim neću dodavati neke nove zahtjeve po tom pitanju.
+
+User panel i Admin panel su jako dobro osmišljeni. Savjetujem da user panel bude što jednostavniji za upotrebu, kako bi odgovarao i korisnicima koji nisu na visokom nivou informatičke pismenosti.
+
+
+
